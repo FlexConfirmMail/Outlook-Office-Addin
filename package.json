@@ -50,7 +50,7 @@
     "acorn": "^8.15.0",
     "babel-loader": "^10.0.0",
     "babel-plugin-module-resolver": "^5.0.2",
-    "copy-webpack-plugin": "^13.0.1",
+    "copy-webpack-plugin": "^14.0.0",
     "eslint-import-resolver-babel-module": "^5.3.2",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-office-addins": "^4.0.6",
@@ -82,6 +82,10 @@
   "overrides": {
     "eslint-plugin-office-addins": {
       "typescript-eslint": "$typescript-eslint"
+    },
+    "@microsoft/m365agentstoolkit-cli": {
+      "@azure/msal-node": "^7.2.4",
+      "tar": "^8.1.4"
     }
   }
 }
